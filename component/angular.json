@@ -9,21 +9,31 @@
     "@servoy/smartdocumenteditor": {
       "projectType": "library",
       "root": "projects/smartdocumenteditor",
-      "sourceRoot": "projects/smartdocumenteditor/src",
+      "sourceRoot": "projects/smartdocumenteditor",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
             "tsConfig": "projects/smartdocumenteditor/tsconfig.lib.json",
-            "project": "projects/smartdocumenteditor/ng-package.json"
+            "outputPath": "dist/servoy/smartdocumenteditor",
+            "assets": [
+              "projects/smartdocumenteditor/assets",
+              "projects/smartdocumenteditor/src/assets"
+            ],
+            "allowedNonPeerDependencies": [
+              "@ckeditor/ckeditor5-angular",
+              "@ckeditor/ckeditor5-pagination",
+              "ckeditor5",
+              "juice"
+            ]
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/smartdocumenteditor/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/smartdocumenteditor/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           }
         },

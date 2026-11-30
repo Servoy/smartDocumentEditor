@@ -1,12 +1,14 @@
 {
     "name": "@servoy/smartdocumenteditor",
+    "exports": {
+      ".": "./src/public-api.ts"
+    },
     "version": "2026.9.2",
     "dependencies": {
-        "@ckeditor/ckeditor5-angular": "11.2.0",
-        "@ckeditor/ckeditor5-pagination": "48.4.0",
-        "ckeditor5": "48.4.0",
-        "juice": "12.1.2",
-        "tslib": "*"
+        "@ckeditor/ckeditor5-angular": "13.1.0",
+        "@ckeditor/ckeditor5-pagination": "49.1.0",
+        "ckeditor5": "49.1.0",
+        "juice": "12.2.6"
     },
     "license": "MIT",
     "repository": {
